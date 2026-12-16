@@ -5,7 +5,7 @@
 august
 </h3>
 <!-- desc -->
-<p align="center"><b>21+ (dnfriend >18)</b> ; <i>they/them</i>
+<p align="center"><b>21+ (dnfriend >18)</b> ; <i>they/them</i> ; <i>zzz = afk/offtab</i>
 <p align="center"><b>happily engaged - 5 years together, nearly 10 years knowing you!</b></p>
 <p align="center"><i>gap moe jack of all trades loser ironicism</i></p>
 <!-- aka -->
